@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecno2026</title>
+    <!-- LINK  CSS BOOTSTRAP  -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- LINK FONTAWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <!-- LINK CSS -->
+<link rel="stylesheet" href="./static/css/boots.css">
+</head>
+<body>
+    <!-- MENU PRINCIPAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">TECNO2026</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#servicios">Servicios</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#ofertas">Ofertas</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#contacto">Contactenos</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Tu Cuenta
+          </a>
+    <ul class="dropdown-menu bg-dark">
+            <li><a class="dropdown-item" href="./templates/inicio.html">Ingrese</a></li>
+            <li><a class="dropdown-item" href="./templates/registro.html">Registrese</a></li>
+            <li><a class="dropdown-item" href="#">Cerrar Sesion</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- carrusel -->
+ <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://imagenes.portafolio.co/files/image_600_455/uploads/2023/09/25/65120137ca50d.jpeg" class="d-block w-100"
+                       class="d-block w-100" 
+           style="width: 100%; height: 849px; object-fit: cover; object-position: center;"
+      alt="img 1">
+    </div>
+    <div class="carousel-item">
+      <img src="https://fabioduartebikes.com/cdn/shop/files/RUTA_TITANIO2_06f45535-8d5e-4715-8204-7e9a3fd38a32.png?v=1762259492&width=360" class="d-block w-100"
+                 class="d-block w-100" 
+           style="width: 100%; height: 849px; object-fit: cover; object-position: center;"
+    alt="img 2">
+    </div>
+    <div class="carousel-item">
+    <img src="https://fabioduartebikes.com/cdn/shop/files/RUTA_TITANIO1.jpg?v=1762259492&width=1100" class="d-block w-100"
+                    class="d-block w-100" 
+        style="width: 100%; height: 849px; object-fit: cover; object-position: center;"
+    alt="img 3">
+    </div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+</button>
+</div>
+<!-- SECCION DE SERVICIOS -->
+
+<section id="servicios" class="bg-dark bg-gradient text-white p-4 rounded">
+    <div class="container">
+        <h2 class="text-center">NUESTROS SERVICIOS</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card bg-dark text-white h-100">
+                    <img src="https://fabioduartebikes.com/cdn/shop/files/RUTA_TITANIO4_a14ebb5e-54db-4f5f-88c2-91e5fb72a4a6.png?v=1762259492&width=493" class="card-img-top" alt="Bicicleta de velocidad">
+                    <div class="card-body">
+                        <h5 class="card-title">Ventas Biker Veloz</h5>
+                        <p class="card-text">Vendemos bicicletas para tu velocidad de ultima tecnologia.</p>
+                        <a href="#" class="btn btn-secondary">Ver Mas</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card bg-dark text-white h-100">
+                    <img src="https://media.revistagq.com/photos/5cd5804bd1dca86286c0929f/4:3/w_3424,h_2568,c_limit/mejores%20bicicletas%20de%20montan%CC%83a.jpg" class="card-img-top" alt="Bicicleta de montaña">
+                    <div class="card-body">
+                        <h5 class="card-title">Ventas Biker Xtremo</h5>
+                        <p class="card-text">Vendemos bicicletas para tus aventuras en lo extremo.</p>
+                        <a href="#" class="btn btn-secondary">Ver Mas</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card bg-dark text-white h-100">
+                    <img src="https://img.magnific.com/foto-gratis/primer-plano-persona-que-repara-piezas-bicicleta-herramienta-profesional-patio-su-casa-toma-detallada-desviador-trasero-bicicleta-engranaje-que-esta-reparando-ajustando-ajustador-barril-especializado_482257-67013.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top" alt="Mantenimiento de bicicletas">
+                    <div class="card-body">
+                        <h5 class="card-title">Mantenimiento a tu Equipo</h5>
+                        <p class="card-text">Ofrecemos Todo tipo De Mantenimiento a Tu Compañera de Viajes.</p>
+                        <a href="#" class="btn btn-secondary">Ver Mas</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="servcios" class="bg-dark text-white p-4 rounded">
+<div class="container my-5" id="ofertas">
+    <!-- Encabezado de la Sección -->
+    <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-3">
+        <div>
+            <h2 class="fw-bold mb-0 text-white">🔥 Ofertas Relámpago en Bicicletas</h2>
+            <p class="text-mute mb-0">Descuentos exclusivos por tiempo limitado</p>
+        </div>
+        <a href="#" class="btn btn-outline-primary btn-sm rounded-pill px-3">Ver todas las ofertas.</a>
+    </div>
+
+
+    <!-- Rejilla de Cards -->
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+       
+        <!-- Tarjeta 1: PC Gaming -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm card-oferta">
+                <!-- Badge de Descuento -->
+                <span class="badge bg-danger badge-descuento rounded-pill">-25% OFF</span>
+                <!-- Imagen del Producto -->
+                <img src="https://http2.mlstatic.com/D_Q_NP_932935-MCO79235700276_092024-F-bicicleta-gw-700-ruta-carretera-7x2-marco-aluminio-sensah.webp" class="card-img-top p-3 rounded-4" alt="PC Gaming">
+                <!-- Cuerpo de la Tarjeta -->
+                <div class="card-body d-flex flex-column bg-secondary">
+                    <span class="text-uppercase text-muted fs-7 fw-bold mb-1">Para Amantes A la Velocidad</span>
+                    <h5 class="card-title fw-bold text-dark mb-2">Bicicleta Gw 700 Ruta Carretera 7x2 Marco Aluminio Sensah</h5>
+                    <!-- Especificaciones cortas -->
+                    <p class="card-text text-muted small flex-grow-1">
+                        - Marco y tenerdor aluminio hidroformado cableado interno  <br>
+                        - Manilar de cambio integrado sensah r7 2x7 ergopower <br>
+                        - Descarrilador r7 <br>
+                        - Tensor r7 <br>
+                        - Juego de freno caliper (herradura) <br>
+                        - Doble plato 39-53 <br>
+                        - Crctucho rodamientos sellado 118 mm <br>
+                        - Cadenilla 7 V <br>
+                        - Pacha rosca tridiamond 13-28t <br>
+                        - Juego de manzanas aluminio <br>
+                        - Rines 700 doble pared on trail zero 36h <br>
+                        - neumatico kenda 700 <br>
+                        - llanta 700X28 <br>
+                        - codo aluminio <br>
+                        - tubo de sillin aluminio 27,2 <br>
+                        - direccion 420 mm <br>
+                        - cinta on trail tipo carbono <br>
+                    </p>
+                    <!-- Precios -->
+                    <div class="mb-3">
+                        <span class="precio-anterior d-block">$1,599.99</span>
+                        <span class="precio-actual">$1,199.99</span>
+                    </div>
+                    <!-- Botón de Acción -->
+                    <button class="btn btn-primary w-100 fw-bold d-flex align-items-center justify-content-center gap-2">
+                        <i class="bi bi-cart-plus"></i> Añadir al carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Tarjeta 2: PC Oficina -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm card-oferta bg-secondary">
+                <span class="badge bg-warning text-dark badge-descuento rounded-pill">-15% OFF</span>
+                <img src="https://http2.mlstatic.com/D_Q_NP_816973-MCO119273126891_102026-F-bicicleta-mtb-gw-aluminio-scorpion-shimano-7-montana.webp" class="card-img-top p-3 rounded-4" alt="PC Oficina">
+                <div class="card-body d-flex flex-column">
+                    <span class="text-uppercase text-muted fs-7 fw-bold mb-1">Para Adictos a lo extremo</span>
+                    <h5 class="card-title fw-bold text-dark mb-2">Bicicleta Mtb Gw Aluminio Scorpion Shimano 7 Montaña</h5>
+                    <p class="card-text text-muted small flex-grow-1">
+                        Género Unisex <br>
+                        Material del marcoAluminio <br>
+                        Número de cambios7 <br>
+                        Tipo de freno Disco mecánico <br>
+                        Suspensión Delantera <br>
+                        Rin29 pulgadasMarcaGWModelo2021 <br>
+                        Descripción de frenoDISCO MECANICO ALUMINIO 160MM/6 TORNILLOS QR.TipoBicicletas de montaña <br>
+                        Descripción de marcoSCORPION 29Cambio delanteroSCORPION 3*7 MECÁNICA.Cambio traseroSCORPION 3*7 MECÁNICA. <br>
+                        BielaAluminioDescripción de bielaTRIPLATO GW SEVEN7AL 24/34/42 T * 170 MM. <br>
+
+                    </p>
+                    <div class="mb-3">
+                        <span class="precio-anterior d-block">$549.99</span>
+                        <span class="precio-actual">$467.49</span>
+                    </div>
+                    <button class="btn btn-primary w-100 fw-bold d-flex align-items-center justify-content-center gap-2">
+                        <i class="bi bi-cart-plus"></i> Añadir al carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+
+                <!-- Tarjeta 2: PC Oficina -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm card-oferta bg-secondary">
+                <span class="badge bg-warning text-dark badge-descuento rounded-pill">-15% OFF</span>
+                <img src="https://media.falabella.com/falabellaCO/160263675_01/w=1200,h=1200,fit=pad" class="card-img-top p-3 rounded-4" alt="PC Oficina">
+                <div class="card-body d-flex flex-column">
+                    <span class="text-uppercase text-muted fs-7 fw-bold mb-1">Para tu dia a dia</span>
+                    <h5 class="card-title fw-bold text-dark mb-2">BICICLETA MTB/URBANA GW ATLAS RIN29 21VEL – ACERO FRENOS DE DISCO</h5>
+                    <p class="card-text text-muted small flex-grow-1">
+                        Marco: GW Atlas 29P Acero, cableado semi-interno <br>
+
+                        Suspensión: GW 29P Ahead T9, eje 9 mm <br>
+
+                        Juego de dirección: GW semi-integrado 1-1/8” <br>
+
+                        Palancas de cambios: GW Integrada Aluminio 7 Velocidades <br>
+
+                        Juego de bielas: Acero 3x (24/34/42)T170 mm <br>
+
+                        Desviador delantero: GW Negro 7 Vel Top-Pull <br>
+
+                        Desviador trasero: GW Negro 7 Vel <br>
+
+                        Frenos: Acero mecánico (disco) <br>
+
+                        Juego de cubos: Rosca Eje 3/8” 36H 6/7 Vel, acero balines <br>
+
+                        Llantas: 29×2.125 Negra <br>
+
+                        Rines: 29P 29×1.75 Aluminio Negro <br>
+
+                        Neumáticos: 29×1.95 / 2.125 A/V 48 mm <br>
+
+                        Cadena: 1/2″x3/32″ 114L Brown <br>
+
+                        Manubrio: Acero negro RISE 720 mm / 31.8 mm <br>
+
+                        Potencia y abrazadera: GW Aluminio 31.8 mm <br>
+
+                        Sillín: GW Negro Cremallera 270×160 mm <br>
+
+                        Peso aproximado: 17,06 kg <br>
+                    </p>
+                    <div class="mb-3">
+                        <span class="precio-anterior d-block">$549.99</span>
+                        <span class="precio-actual">$467.49</span>
+                    </div>
+                    <button class="btn btn-primary w-100 fw-bold d-flex align-items-center justify-content-center gap-2">
+                        <i class="bi bi-cart-plus"></i> Añadir al carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="bg-secondary">
+    <div class="container">
+        <h2 class="text-center mb4">NUESTROS CLIENTES</h2>
+        <div class="marquee">
+            <div class="marquee-content d-flex align-items-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8FXtKQ83IiJDb8emJOtwPXteFVlATiNJYGo-NflG8aQ&s=10 alt=" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuZeRzU6Iy98pXcirK5UINImwBNLn7wR0d8w5gf9SQEinieXlVwDSVmE&s=10" alt="" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWMs8X-qv2nCW1WC7XS95GSxZyUM0BFfLpJrxNOxWfnAnN4zLzDCr2XyN3&s=10" alt="" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcrZa8P2F3dluALyn4W0i9nXWCBlMFqTFM3oEDmUegvQ&s=10" alt="" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafJYzFSkuPq6U0OWrd2shMfzbcFyD8CsC2kEtKf-OQDHwRMJZ1ByDVbug&s=10" alt="" class="mx-4" height="50px">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8FXtKQ83IiJDb8emJOtwPXteFVlATiNJYGo-NflG8aQ&s=10 alt=" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuZeRzU6Iy98pXcirK5UINImwBNLn7wR0d8w5gf9SQEinieXlVwDSVmE&s=10" alt="" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWMs8X-qv2nCW1WC7XS95GSxZyUM0BFfLpJrxNOxWfnAnN4zLzDCr2XyN3&s=10" alt="" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcrZa8P2F3dluALyn4W0i9nXWCBlMFqTFM3oEDmUegvQ&s=10" alt="" class="mx-4" height="50px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafJYzFSkuPq6U0OWrd2shMfzbcFyD8CsC2kEtKf-OQDHwRMJZ1ByDVbug&s=10" alt="" class="mx-4" height="50px">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECCION DE FORMULARIO DE CONATCTO-->
+ <section id="contacto" class="bg-secondary py-5">
+    <div class="container ">
+        <div class="row bg-dark text-white">
+            <div class="col-md-6 mb-4"><br>
+                <h2 class="text-center">CONTACTENOS</h2>
+                <form action="">
+                    <div class="mb-3">
+                        <label for="" class="form-label">Nombre:</label>
+                        <input type="text" name="" id="" class="form-control" required="required">
+                    </div>
+                    <div class="mb-3">
+                        <label for="" class="form-label">Correo:</label>
+                        <input type="email" name="" id="" class="form-control" required="required">
+                    </div>
+                    <div class="mb-3"><label for="" class="form-label">mensaje:</label>
+                        <textarea name="" id="" rows="8" class="form-control" require=""></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar🚀</button>
+
+
+
+                </form>
+            </div><br>
+            <!--SECCION DE MAPA DE UBICACION-->
+            <deiv class="col-md-6"><br>
+                <h2 class="mb-3">NUESTRA UBICACION</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1148.58891950533!2d-74.11103502366234!3d4.668226691842865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1795826512676!5m2!1ses-419!2sco" width="95%" height="80%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </deiv>
+        </div>
+    </div>
+</section>
+<!-- seccion pie de pagina  -->
+<footer class="bg-dark bg-opacity-0">
+    <p class="mb-2 text-center text-white">&copy;Todos los derechos reservados autor @Danielf T</p>
+    <div class="social-icons text-center text">
+        <a href="https://www.instagram.com/popular/bicycle/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://x.com/?lang=es" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.tiktok.com/explore?lang=es" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+</footer>
+
+
+
+
+    <!-- LINK JS BOOTSTRAP -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</body>
+</html>
