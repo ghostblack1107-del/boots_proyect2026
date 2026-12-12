@@ -1,0 +1,277 @@
+body {
+    padding-top: 56px;
+}
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5rem;
+}
+footer p{
+    color:white;
+    text-align: center;
+}
+.testimonial {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+iframe {
+    width: 100%;
+    border: 0;
+    height: 350px;
+}
+.marquee {
+  overflow: hidden;
+  position: relative;
+}
+.marquee-content {
+  display: flex;
+  animation: marquee 30s linear infinite;
+}
+.marquee-content img {
+  max-height: 50px;
+  object-fit: contain;
+}
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* Esta regla de CSS se utiliza para modificar tamaño imágenes en contenedor section  */
+.carousel-inner .carousel-item img{
+    height: 80vh;
+    width: 90vw;
+}
+
+
+/* Estilos personalizados para mejorar el diseño New Ofertas PC*/
+        .card-oferta {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+        .card-oferta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+        }
+        .badge-descuento {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            z-index: 10;
+            padding: 8px 12px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+        .precio-anterior {
+            text-decoration: line-through;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        .precio-actual {
+            color: #dc3545;
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+
+        /* Paleta principal: verde lima, azul petróleo y crema */
+        :root {
+            --tecno-ink: #102a2b;
+            --tecno-deep: #173f40;
+            --tecno-lime: #b8e34b;
+            --tecno-lime-dark: #91bd2f;
+            --tecno-cream: #f4f1df;
+            --tecno-mint: #dcebc0;
+            --tecno-coral: #ff7a59;
+        }
+
+        body {
+            background: var(--tecno-cream);
+            color: var(--tecno-ink);
+        }
+
+        .navbar.bg-dark {
+            background: var(--tecno-ink) !important;
+            border-bottom: 3px solid var(--tecno-lime);
+        }
+
+        .navbar-brand,
+        .navbar-nav .nav-link {
+            color: #ffffff !important;
+        }
+
+        .navbar-nav .nav-link.active,
+        .navbar-nav .nav-link:hover {
+            color: var(--tecno-lime) !important;
+        }
+
+        .dropdown-menu.bg-dark {
+            background: var(--tecno-deep) !important;
+            border: 1px solid rgba(184, 227, 75, 0.35);
+        }
+
+        .dropdown-item {
+            color: #ffffff;
+        }
+
+        .dropdown-item:hover,
+        .dropdown-item:focus {
+            background: var(--tecno-lime);
+            color: var(--tecno-ink);
+        }
+
+        .carousel-indicators [data-bs-target] {
+            background-color: var(--tecno-lime);
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            border-radius: 50%;
+            background-color: var(--tecno-ink);
+        }
+
+        #servicios.bg-dark,
+        #servcios.bg-dark,
+        footer.bg-dark {
+            background: var(--tecno-ink) !important;
+        }
+
+        #servicios,
+        #servcios {
+            border-radius: 0 !important;
+        }
+
+        #servicios h2,
+        #servcios h2,
+        #contacto h2 {
+            letter-spacing: 0.04em;
+        }
+
+        .card.bg-dark {
+            border: 1px solid rgba(184, 227, 75, 0.25);
+            background: var(--tecno-deep) !important;
+        }
+
+        .card-oferta {
+            background: #ffffff;
+        }
+
+        .card-oferta .card-body,
+        .card-oferta .card-body.bg-secondary,
+        .card-oferta.bg-secondary {
+            background: #ffffff !important;
+        }
+
+        .card-oferta .card-title {
+            color: var(--tecno-ink) !important;
+        }
+
+        .card-oferta .text-muted {
+            color: #607173 !important;
+        }
+
+        .btn-primary,
+        .btn-primary:focus,
+        .btn-primary:active {
+            background: var(--tecno-lime) !important;
+            border-color: var(--tecno-lime) !important;
+            color: var(--tecno-ink) !important;
+        }
+
+        .btn-primary:hover {
+            background: var(--tecno-lime-dark) !important;
+            border-color: var(--tecno-lime-dark) !important;
+            color: #ffffff !important;
+        }
+
+        .btn-secondary,
+        .btn-secondary:focus,
+        .btn-secondary:active {
+            background: var(--tecno-lime) !important;
+            border-color: var(--tecno-lime) !important;
+            color: var(--tecno-ink) !important;
+        }
+
+        .btn-secondary:hover {
+            background: var(--tecno-lime-dark) !important;
+            border-color: var(--tecno-lime-dark) !important;
+        }
+
+        .btn-outline-primary {
+            color: var(--tecno-lime) !important;
+            border-color: var(--tecno-lime) !important;
+        }
+
+        .btn-outline-primary:hover {
+            background: var(--tecno-lime) !important;
+            color: var(--tecno-ink) !important;
+        }
+
+        .badge.bg-danger {
+            background: var(--tecno-coral) !important;
+        }
+
+        .badge.bg-warning {
+            background: var(--tecno-lime) !important;
+        }
+
+        .precio-anterior {
+            color: #789091;
+        }
+
+        .precio-actual {
+            color: var(--tecno-coral);
+        }
+
+        section.bg-secondary {
+            background: var(--tecno-mint) !important;
+        }
+
+        #contacto.bg-secondary {
+            background: var(--tecno-mint) !important;
+        }
+
+        #contacto .row.bg-dark {
+            background: var(--tecno-deep) !important;
+            border: 1px solid rgba(184, 227, 75, 0.25);
+            border-radius: 14px;
+        }
+
+        #contacto .form-control {
+            border: 1px solid #a8b9b0;
+            background: var(--tecno-cream);
+            color: var(--tecno-ink);
+        }
+
+        #contacto .form-control:focus {
+            border-color: var(--tecno-lime);
+            box-shadow: 0 0 0 0.25rem rgba(184, 227, 75, 0.28);
+        }
+
+        .marquee {
+            padding: 12px 0;
+        }
+
+        .social-icons a {
+            color: var(--tecno-lime);
+        }
+
+        footer {
+            padding: 20px 0;
+            background: var(--tecno-ink) !important;
+        }
